@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JavaScript - ePortfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #f0f4ff, #e4ecf9);
+        color: #333;
+      }
+
+      .navbar {
+        background: linear-gradient(90deg, #4a00e0, #8e2de2);
+      }
+
+      .navbar-brand {
+        font-weight: bold;
+        font-size: 1.4rem;
+        letter-spacing: 1px;
+      }
+
+      h1,
+      h3 {
+        font-weight: 700;
+        color: #2d2d2d;
+      }
+
+      p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+        color: #555;
+      }
+
+      .hero {
+        background: #fff;
+        color: black;
+        padding: 40px 20px;
+        border-radius: 15px;
+        text-align: center;
+        margin-bottom: 40px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+      }
+
+      .card-custom {
+        background: #fff;
+        border-radius: 16px;
+        padding: 25px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        margin-bottom: 30px;
+      }
+
+      .card-custom:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+      }
+
+      .btn-custom {
+        border: none;
+        padding: 10px 20px;
+        font-size: 1rem;
+        font-weight: 600;
+        background: linear-gradient(135deg, #6a11cb, #8e2de2);
+        color: white;
+        border-radius: 10px;
+        transition: all 0.25s ease;
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+      }
+
+      .btn-custom:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      footer {
+        background: #111;
+        color: #ccc;
+        text-align: center;
+        padding: 25px;
+        margin-top: 40px;
+      }
+
+      footer a {
+        color: #bbb;
+        margin: 0 12px;
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      footer a:hover {
+        color: #fff;
+      }
+
+      pre {
+        background: #f5f5f5;
+        padding: 15px;
+        border-radius: 10px;
+        overflow-x: auto;
+        box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.08);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">My ePortfolio</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto fw-semibold">
+            <li class="nav-item">
+              <a class="nav-link" href="fullstack.html">Full Stack</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="html.html">HTML</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="css.html">CSS</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="bootstrap.html">Bootstrap</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="javascript.html">JavaScript</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="container mt-4">
+      <div class="hero">
+        <h2>JavaScript</h2>
+        <p>
+          JavaScript brings interactivity and dynamic functionality to web
+          pages. It allows developers to manipulate content, handle user
+          actions, and create responsive applications.
+        </p>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+      <div class="card-custom">
+        <h3>About JavaScript</h3>
+        <p>
+          JavaScript is an acute scripting programming language that creates
+          interactivity and a dynamic nature on web pages. Whereas HTML defines
+          structure and CSS style content, JavaScript enables the developer to
+          create, remove and adjust the document object model (DOM), respond to
+          user input and change page content without a page refresh in the
+          browser. This increases the interest and functionality of websites. In
+          an example, JavaScript may be used to validate input, provide
+          notifications, refresh live data, or even create interactive elements
+          like sliders and dropdown menus. JavaScript can run both on the
+          client-side (browser) and server-side (Node.js), making it essential
+          for full stack development.
+        </p>
+      </div>
+
+      <div class="card-custom">
+        <h3>Example: Alert Button</h3>
+        <p>Click the button below to see JavaScript in action:</p>
+        <button
+          onclick="alert('Hello! Welcome to JavaScript!')"
+          class="btn btn-custom mb-3"
+        >
+          Click Me
+        </button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Your Name. All rights reserved.</p>
+      <p>
+        <a href="https://www.linkedin.com/in/yourprofile">LinkedIn</a> |
+        <a href="https://github.com/yourusername">GitHub</a> |
+        <a href="mailto:youremail@example.com">Email</a>
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

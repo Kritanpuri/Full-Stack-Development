@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap - ePortfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Theme matched to index & fullstack & css pages */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #f0f4ff, #e4ecf9);
+        color: #333;
+      }
+
+      .navbar {
+        background: linear-gradient(90deg, #4a00e0, #8e2de2);
+      }
+
+      .navbar-brand {
+        font-weight: bold;
+        font-size: 1.4rem;
+        letter-spacing: 1px;
+      }
+
+      h1,
+      h3 {
+        font-weight: 700;
+        color: #2d2d2d;
+      }
+
+      p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+        color: #555;
+      }
+
+      .card-custom {
+        background: #fff;
+        border-radius: 16px;
+        padding: 25px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+      }
+
+      .card-custom:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+      }
+
+      img.img-thumbnail {
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      .btn-custom {
+        border: none;
+        padding: 10px 20px;
+        font-size: 1rem;
+        font-weight: 600;
+        background: linear-gradient(135deg, #6a11cb, #8e2de2);
+        color: white;
+        border-radius: 10px;
+        transition: all 0.25s ease;
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+      }
+
+      .btn-custom:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      footer {
+        background: #111;
+        color: #ccc;
+        text-align: center;
+        padding: 25px;
+        margin-top: 40px;
+      }
+
+      footer a {
+        color: #bbb;
+        margin: 0 12px;
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      footer a:hover {
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">My ePortfolio</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto fw-semibold">
+            <li class="nav-item">
+              <a class="nav-link" href="fullstack.html">Full Stack</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="html.html">HTML</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="css.html">CSS</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="bootstrap.html">Bootstrap</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="javascript.html">JavaScript</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Content -->
+    <div class="container mt-5">
+      <div class="card-custom">
+        <h1>Bootstrap</h1>
+
+        <p>
+          Bootstrap A bootstrap is an accessible front-end framework that is
+          applied to create responsive and mobile-first websites fast and
+          comfortably. It uses HTML, CSS and JavaScript and it is preconfigured
+          with navigation bars, buttons, forms, modals, carousels, etc. When a
+          developer employs Bootstrap, he/she takes less time to develop a style
+          since he/she is not required to develop each style; rather, he/she can
+          use existing classes to design to achieve a professional style.
+          Another strong capability of Bootstrap is the grid system depicted on
+          a web page which subdivides into rows and columns. It is also easy to
+          develop layouts in this system that work automatically on the various
+          screen sizes of the different devices such that the websites appear
+          well on the desktop, tablets and mobile applications without the need
+          to provide distinct CSS per device. Bootstrap also has in-built themes
+          and utilities too. As an example, something such as text-primary,
+          bg-success, or btn-danger can quickly add systematic colors and
+          styles. With its JavaScript elements, e.g. dropdown menus, or
+          accordions, it enables the developer to provide functionality without
+          the need to write custom JavaScript. Bootstrap is an extremely popular
+          tool among the professionals to develop websites because of its
+          adherence to responsive design principles. It is highly compatible
+          with other technologies as well as frameworks, which makes it flexible
+          in use be it in a small application or large application.
+        </p>
+
+        <h3 class="mt-4">Example:</h3>
+        <img
+          src="Screenshot 2025-08-21 105008.png"
+          alt=""
+          class="img-thumbnail mt-2"
+        />
+
+        <p class="mt-4">Output:</p>
+        <img
+          src="Screenshot 2025-08-21 105042.png"
+          alt=""
+          class="img-thumbnail mt-2"
+        />
+
+        <div class="mt-4">
+          <button class="btn btn-custom">Click Me</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Your Name. All rights reserved.</p>
+      <p>
+        <a href="https://www.linkedin.com/in/yourprofile">LinkedIn</a> |
+        <a href="https://github.com/yourusername">GitHub</a> |
+        <a href="mailto:youremail@example.com">Email</a>
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
